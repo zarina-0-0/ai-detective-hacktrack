@@ -1,0 +1,16 @@
+{
+  "documents": 10,
+  "words": 5646,
+  "claims": 36,
+  "questions": 12,
+  "question_types": {
+    "Прямой": 2,
+    "Multi-hop": 2,
+    "Временной": 2,
+    "Правило + исключение": 2,
+    "Противоречие": 2,
+    "Недостаточно данных": 2
+  },
+  "evidence_valid": true,
+  "claim_document_ids_valid": true
+}
