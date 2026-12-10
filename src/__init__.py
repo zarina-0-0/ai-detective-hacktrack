@@ -1,0 +1,1 @@
+"""AI Detective project modules."""
